@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@next/mdx": "16.5.0",
-    "framer-motion": "14.14.0",
+    "framer-motion": "15.0.1",
     "gray-matter": "4.0.3",
     "next": "16.5.0",
     "react": "19.3.1",
