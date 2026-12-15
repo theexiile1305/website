@@ -15,7 +15,7 @@ export default function ImpressumPage() {
         <div className="space-y-10 text-zinc-400 leading-relaxed">
           <section>
             <h2 className="text-lg font-semibold text-zinc-200 mb-3">
-              Information pursuant to § 5 TMG (German Telemedia Act)
+              Information pursuant to § 5 DDG
             </h2>
             <p>Michael Fuchs</p>
             <p className="mt-2 text-zinc-500 italic">
@@ -42,18 +42,6 @@ export default function ImpressumPage() {
 
           <section>
             <h2 className="text-lg font-semibold text-zinc-200 mb-3">Disclaimer</h2>
-
-            <h3 className="text-base font-semibold text-zinc-300 mb-2">Liability for Content</h3>
-            <p className="text-sm mb-4">
-              As a service provider, I am responsible for my own content on these pages in
-              accordance with general laws pursuant to § 7 para. 1 TMG. However, pursuant to §§ 8 to
-              10 TMG, I am not obligated to monitor transmitted or stored third-party information or
-              to investigate circumstances that indicate illegal activity. Obligations to remove or
-              block the use of information under general laws remain unaffected. Liability in this
-              regard is only possible from the point in time at which a concrete infringement of the
-              law becomes known. Upon becoming aware of any such violations, I will remove the
-              relevant content immediately.
-            </p>
 
             <h3 className="text-base font-semibold text-zinc-300 mb-2">Liability for Links</h3>
             <p className="text-sm mb-4">
